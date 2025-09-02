@@ -18,7 +18,7 @@ console.log("Okunacak kitap sayısı:" + " " + readBook, (typeof readBook));
 console.log("Her kitap ortalama:" + " " + bookPage + " sayfa", (typeof bookPage));
 console.log("Günde:" + " " + readPage + " okuyabiliyorsun.", (typeof readPage));
 console.log("Son okuduğun kitap:" + " " + lastBook, (typeof lastBook));
-console.log("Tüm kütüphaneyi" + " "  + totalDay + " günde bitirabilirsin.", (typeof totalDay));
-console.log("Her bir kitabı yaklaşık" + " " + oneBook +  " " + "günde bitirabilirsin", (typeof oneBook));
+console.log("Tüm kütüphaneyi" + " "  + totalDay + " günde bitirebilirsin.", (typeof totalDay));
+console.log("Her bir kitabı yaklaşık" + " " + oneBook +  " " + "günde bitirebilirsin", (typeof oneBook));
 
 
